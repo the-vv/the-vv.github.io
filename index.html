@@ -25,6 +25,8 @@
 </script>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="gridbg"></div><div class="spot" id="spot"></div></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav">
   <div class="wrap">
@@ -49,33 +51,37 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="tag"><i></i>Open to Angular roles in Kochi</span>
-      <h1>Vishnu Vinod</h1>
-      <p class="role"><b>Feature Tech Lead</b> · Angular + .NET Core Full Stack Developer</p>
-      <p class="lead">I build and lead enterprise Angular apps for fintech. My team ships remittance products used by banks and exchange houses across the GCC, from first prototype to client release.</p>
-      <div class="cta">
+      <span class="tag rise" style="--d:0"><i></i>Open to Angular roles in Kochi</span>
+      <h1 class="rise" style="--d:1">Vishnu Vinod</h1>
+      <p class="role rise" style="--d:2"><b>Feature Tech Lead</b> · Angular + .NET Core Full Stack Developer</p>
+      <p class="typed rise" style="--d:3" aria-hidden="true">I build <b id="typed"></b><span class="caret"></span></p>
+      <p class="lead rise" style="--d:4">I build and lead enterprise Angular apps for fintech. My team ships remittance products used by banks and exchange houses across the GCC, from first prototype to client release.</p>
+      <div class="cta rise" style="--d:5">
         <a class="btn solid" href="#contact">Hire me
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn ghost" href="assets/Vishnu_Vinod_Resume.pdf" target="_blank" rel="noopener">Download CV
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
       </div>
-      <div class="stats">
-        <div><b>4+</b><span>years of enterprise Angular</span></div>
-        <div><b>30+</b><span>features shipped by my team</span></div>
-        <div><b>4+</b><span>fintech products delivered</span></div>
-        <div><b>20+</b><span>Azure pipelines built</span></div>
+      <div class="stats rise" style="--d:6">
+        <div><b><span data-count="4">4</span>+</b><span>years of enterprise Angular</span></div>
+        <div><b><span data-count="30">30</span>+</b><span>features shipped by my team</span></div>
+        <div><b><span data-count="4">4</span>+</b><span>fintech products delivered</span></div>
+        <div><b><span data-count="20">20</span>+</b><span>Azure pipelines built</span></div>
       </div>
     </div>
-    <figure class="portrait">
+    <figure class="portrait rise" style="--d:2">
       <img src="assets/img/vishnu-portrait.webp" alt="Illustrated portrait of Vishnu Vinod" width="720" height="886" fetchpriority="high">
-      <figcaption><span>Angular</span><span>TypeScript</span><span>.NET Core</span><span>Azure DevOps</span></figcaption>
+      <figcaption><span style="--i:0">Angular</span><span style="--i:1">TypeScript</span><span style="--i:2">.NET Core</span><span style="--i:3">Azure DevOps</span></figcaption>
     </figure>
   </div>
 </section>
 
+<div class="marquee" aria-label="Tech stack"><div><span>Angular</span><span>TypeScript</span><span>RxJS</span><span>NgRx</span><span>ASP.NET Core</span><span>Node.js</span><span>NestJS</span><span>Azure DevOps</span><span>Docker</span><span>MongoDB</span><span>Ionic</span><span>Capacitor</span><span>Tailwind CSS</span><span>OpenAI GPT APIs</span><span aria-hidden="true">Angular</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">RxJS</span><span aria-hidden="true">NgRx</span><span aria-hidden="true">ASP.NET Core</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">NestJS</span><span aria-hidden="true">Azure DevOps</span><span aria-hidden="true">Docker</span><span aria-hidden="true">MongoDB</span><span aria-hidden="true">Ionic</span><span aria-hidden="true">Capacitor</span><span aria-hidden="true">Tailwind CSS</span><span aria-hidden="true">OpenAI GPT APIs</span></div></div>
+
 <section id="about">
   <div class="wrap about reveal">
     <div>
+      <p class="kicker">About me</p>
       <h2>Elite Angular craft, led from the front</h2>
       <div class="focus">
         <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Leading a 5-member cross-functional team: Angular, backend, Python, QC and BA</span></div>
@@ -95,11 +101,12 @@
 <section id="experience">
   <div class="wrap">
     <div class="reveal">
+      <p class="kicker">Experience</p>
       <h2>A track record built at the top of the stack</h2>
       <p class="lead">From intern to tech lead, shipping Angular products for universities, HR platforms and fintech.</p>
     </div>
-    <div class="xp">
-      <article class="job now reveal">
+    <div class="xp tl">
+      <article class="job now reveal glow">
         <div class="when"><b>Dec 2025 – Present</b>Kochi, India<br><span class="pill">Current role</span></div>
         <div>
           <h3>Feature Tech Lead</h3>
@@ -115,7 +122,7 @@
           </ul>
         </div>
       </article>
-      <article class="job reveal">
+      <article class="job reveal glow">
         <div class="when"><b>Jun 2025 – Nov 2025</b>Kochi, India</div>
         <div>
           <h3>Senior Angular Developer</h3>
@@ -127,7 +134,7 @@
           </ul>
         </div>
       </article>
-      <article class="job reveal">
+      <article class="job reveal glow">
         <div class="when"><b>Jun 2022 – May 2025</b>Hyderabad, India (Remote)</div>
         <div>
           <h3>Software Engineer</h3>
@@ -140,7 +147,7 @@
           </ul>
         </div>
       </article>
-      <article class="job reveal">
+      <article class="job reveal glow">
         <div class="when"><b>Jun 2021 – Nov 2021</b>Hyderabad, India (Remote)</div>
         <div>
           <h3>Software Engineer Intern</h3>
@@ -153,8 +160,8 @@
     </div>
 
     <h3 class="sub reveal">Freelance and contract</h3>
-    <div class="xp" style="margin-top:20px">
-      <article class="job reveal">
+    <div class="xp tl" style="margin-top:20px">
+      <article class="job reveal glow">
         <div class="when"><b>2023 – Apr 2026</b>London, UK (Remote)</div>
         <div>
           <h3>Front-End Development Lead (Contract)</h3>
@@ -167,7 +174,7 @@
           </ul>
         </div>
       </article>
-      <article class="job reveal">
+      <article class="job reveal glow">
         <div class="when"><b>2022 – Apr 2026</b>India (Remote)</div>
         <div>
           <h3>Senior Angular Developer (Contract)</h3>
@@ -181,7 +188,7 @@
           </ul>
         </div>
       </article>
-      <article class="job reveal">
+      <article class="job reveal glow">
         <div class="when"><b>2026 – Present</b>Freelance</div>
         <div>
           <h3>Developer and Maintainer</h3>
@@ -198,17 +205,18 @@
 <section id="skills">
   <div class="wrap">
     <div class="reveal">
+      <p class="kicker">Skills</p>
       <h2>The full-stack arsenal</h2>
       <p class="lead">Angular first, backed by the backend, cloud and AI skills to ship a product end to end.</p>
     </div>
     <div class="skills">
-      <div class="skill big reveal"><h3>Frontend</h3><div class="chips"><span>Angular</span><span>TypeScript</span><span>JavaScript (ES6+)</span><span>RxJS</span><span>NgRx</span><span>HTML5</span><span>CSS3</span><span>SCSS</span><span>Tailwind CSS</span><span>Ionic</span><span>Capacitor</span><span>Astro</span></div></div>
-      <div class="skill reveal"><h3>Backend</h3><div class="chips"><span>ASP.NET Core (C#)</span><span>Node.js</span><span>Express.js</span><span>NestJS</span><span>REST APIs</span><span>Socket.IO</span><span>Python</span></div></div>
-      <div class="skill reveal"><h3>DevOps and tools</h3><div class="chips"><span>Docker</span><span>Azure DevOps</span><span>Azure Pipelines</span><span>CI/CD</span><span>Azure App Service</span><span>DigitalOcean</span><span>IIS</span><span>Windows Server</span><span>Git</span><span>SonarQube</span></div></div>
-      <div class="skill reveal"><h3>Databases</h3><div class="chips"><span>MongoDB</span><span>MySQL</span><span>Oracle</span><span>SQL</span><span>Firebase</span></div></div>
-      <div class="skill reveal"><h3>AI</h3><div class="chips"><span>OpenAI GPT APIs</span><span>LLM agents</span><span>AI chatbots</span><span>AI-assisted development</span></div></div>
-      <div class="skill reveal"><h3>Domain</h3><div class="chips"><span>Fintech</span><span>Remittance</span><span>Payments</span><span>Loyalty and rewards</span><span>HRMS</span></div></div>
-      <div class="skill reveal"><h3>Leadership</h3><div class="chips"><span>Team leadership</span><span>Code reviews</span><span>Mentoring</span><span>Technical interviews</span></div></div>
+      <div class="skill big reveal glow" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></span><h3>Frontend</h3><div class="chips"><span>Angular</span><span>TypeScript</span><span>JavaScript (ES6+)</span><span>RxJS</span><span>NgRx</span><span>HTML5</span><span>CSS3</span><span>SCSS</span><span>Tailwind CSS</span><span>Ionic</span><span>Capacitor</span><span>Astro</span></div></div>
+      <div class="skill reveal glow" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><h3>Backend</h3><div class="chips"><span>ASP.NET Core (C#)</span><span>Node.js</span><span>Express.js</span><span>NestJS</span><span>REST APIs</span><span>Socket.IO</span><span>Python</span></div></div>
+      <div class="skill reveal glow" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg></span><h3>DevOps and tools</h3><div class="chips"><span>Docker</span><span>Azure DevOps</span><span>Azure Pipelines</span><span>CI/CD</span><span>Azure App Service</span><span>DigitalOcean</span><span>IIS</span><span>Windows Server</span><span>Git</span><span>SonarQube</span></div></div>
+      <div class="skill reveal glow" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>Databases</h3><div class="chips"><span>MongoDB</span><span>MySQL</span><span>Oracle</span><span>SQL</span><span>Firebase</span></div></div>
+      <div class="skill reveal glow" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></span><h3>AI</h3><div class="chips"><span>OpenAI GPT APIs</span><span>LLM agents</span><span>AI chatbots</span><span>AI-assisted development</span></div></div>
+      <div class="skill reveal glow" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Domain</h3><div class="chips"><span>Fintech</span><span>Remittance</span><span>Payments</span><span>Loyalty and rewards</span><span>HRMS</span></div></div>
+      <div class="skill reveal glow" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><h3>Leadership</h3><div class="chips"><span>Team leadership</span><span>Code reviews</span><span>Mentoring</span><span>Technical interviews</span></div></div>
     </div>
   </div>
 </section>
@@ -216,37 +224,56 @@
 <section id="projects">
   <div class="wrap">
     <div class="reveal">
+      <p class="kicker">Projects</p>
       <h2>Signature builds</h2>
       <p class="lead">Products I designed and built on my own time. The first three are live, try them.</p>
     </div>
     <div class="projects">
-      <a class="proj live reveal" href="https://postman2ui.thevv.me" target="_blank" rel="noopener">
+      <a class="proj live reveal glow tilt" style="--i:0;--a1:#b8f5d0;--a2:#5eead4" href="https://postman2ui.thevv.me" target="_blank" rel="noopener">
+        <div class="art"><b>P2</b><em>Live</em></div>
+        <div class="inner">
         <div class="top"><h3>Postman2UI</h3><span class="url">postman2ui.thevv.me<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
         <p>Turns a Postman collection into an API console with docs, examples and themes, exported as one standalone HTML file that opens in any browser or embeds by iframe.</p>
+        </div>
       </a>
-      <a class="proj live reveal" href="https://cmdbin.thevv.me" target="_blank" rel="noopener">
+      <a class="proj live reveal glow tilt" style="--i:1;--a1:#d9f99d;--a2:#86efac" href="https://cmdbin.thevv.me" target="_blank" rel="noopener">
+        <div class="art"><b>&gt;_</b><em>Live</em></div>
+        <div class="inner">
         <div class="top"><h3>Command Bin</h3><span class="url">cmdbin.thevv.me<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
         <p>Pastebin-style app for saving long commands and copying them in one click.</p>
         <div class="chips"><span>Angular 20</span></div>
+        </div>
       </a>
-      <a class="proj live reveal" href="https://clipmods.thevv.me" target="_blank" rel="noopener">
+      <a class="proj live reveal glow tilt" style="--i:2;--a1:#a7f3d0;--a2:#67e8f9" href="https://clipmods.thevv.me" target="_blank" rel="noopener">
+        <div class="art"><b>{ }</b><em>Live</em></div>
+        <div class="inner">
         <div class="top"><h3>ClipMods</h3><span class="url">clipmods.thevv.me<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
         <p>Clipboard tool to create, run and share JavaScript mods that process text in one click.</p>
+        </div>
       </a>
-      <div class="proj reveal">
+      <div class="proj reveal glow tilt" style="--i:0;--a1:#e2e8f0;--a2:#b8f5d0">
+        <div class="art"><b>SM</b></div>
+        <div class="inner">
         <h3>SManager AI</h3>
         <p>Income and expense manager.</p>
         <div class="chips"><span>Angular</span><span>Ionic</span><span>Capacitor</span></div>
+        </div>
       </div>
-      <div class="proj reveal">
+      <div class="proj reveal glow tilt" style="--i:1;--a1:#ccfbf1;--a2:#bef264">
+        <div class="art"><b>&lt;/&gt;</b></div>
+        <div class="inner">
         <h3>ShareCode</h3>
         <p>Code sharing platform.</p>
         <div class="chips"><span>Angular</span><span>Node.js</span></div>
+        </div>
       </div>
-      <div class="proj reveal">
+      <div class="proj reveal glow tilt" style="--i:2;--a1:#d1fae5;--a2:#a5f3fc">
+        <div class="art"><b>CN</b></div>
+        <div class="inner">
         <h3>College Notifier</h3>
         <p>College management app.</p>
         <div class="chips"><span>Angular</span><span>Ionic</span><span>Capacitor</span><span>Node.js</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -255,10 +282,11 @@
 <section id="recognition">
   <div class="wrap">
     <div class="reveal">
+      <p class="kicker">Recognition</p>
       <h2>Recognised, certified and published</h2>
     </div>
     <div class="rec">
-      <div class="card award reveal">
+      <div class="card award reveal glow zoom" style="--i:0">
         <h3>Awards</h3>
         <ul>
           <li><b>Rising Star of the Year 2025</b><span>Distinct Infotech Solutions</span></li>
@@ -266,7 +294,7 @@
           <li><b>Multiple Performance Awards</b><span>Idea Elan</span></li>
         </ul>
       </div>
-      <div class="card reveal">
+      <div class="card reveal glow zoom" style="--i:1">
         <h3>Certifications</h3>
         <ul>
           <li><b>Full Stack Web Development with Angular Specialization</b><span>Coursera</span></li>
@@ -277,7 +305,7 @@
           <li><b>The Arduino Platform and C Programming</b></li>
         </ul>
       </div>
-      <div class="card reveal">
+      <div class="card reveal glow zoom" style="--i:2">
         <h3>Publication and education</h3>
         <ul>
           <li><b>Facial Expression Recognition Using Pre-trained Architectures</b><span>Engineering Proceedings (MDPI), Vol. 62, Apr 2024. Co-authored a deep learning study combining AlexNet, ResNet50 and Inception V3 on FER2013, reaching 73.56% accuracy.</span></li>
@@ -291,6 +319,7 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="reveal">
+      <p class="kicker" style="color:#0b0c0e">Contact</p>
       <h2>Let's build something exceptional</h2>
       <p class="lead">Hiring for an Angular or full stack role in Kochi, or have a project in mind? Send me a message.</p>
       <div class="reach">
