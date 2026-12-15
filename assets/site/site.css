@@ -327,3 +327,5 @@ form .btn{background:#b8f5d0;color:#0b0c0e;border-color:#b8f5d0}
 .stats b{font-size:clamp(40px,4.6vw,56px)}
 .stats > div > span{font-size:14px}
 .portrait img{animation:none!important;transform:none!important}
+.portrait figcaption span{animation:fadein .6s ease both;animation-delay:calc(700ms + var(--i,0) * 100ms)}
+@keyframes fadein{from{opacity:0}}
