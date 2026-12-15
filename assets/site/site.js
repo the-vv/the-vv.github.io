@@ -139,7 +139,7 @@
         form = document.getElementById('askForm'), input = document.getElementById('askInput');
   if (!log) return;
   const QA = [
-    {q:'How many years of Angular?', k:['year','experience','how long','exp','yrs','angular experience'],
+    {q:'How many years of Angular?', k:['year','how long','yrs','angular','seniority'],
      a:'4+ years building enterprise Angular and TypeScript apps, since 2021. He started as an intern at Idea Elan and is now a Feature Tech Lead.'},
     {q:'Current role?', k:['current','role','now','job','title','position','designation','company','work at','working'],
      a:'Feature Tech Lead at Distinct Infotech Solutions, Kochi (Dec 2025 to now). Before that he was Senior Angular Developer there (Jun to Nov 2025).'},
@@ -153,7 +153,7 @@
      a:'He built and ran 20+ Azure Pipelines to deploy front end and back end apps to Azure App Service and DigitalOcean. He also uses Docker and IIS on Windows Server.'},
     {q:'AI work?', k:['ai','gpt','llm','chatbot','openai','machine','ml'],
      a:'He built a custom AI chatbot with Node.js, Socket.IO and LLM agents that cut user clicks by 80%, and GPT-powered recruitment tools for resume parsing and applicant evaluation.'},
-    {q:'Key skills?', k:['skill','stack','tech','technolog','know','frontend','front end','typescript','rxjs','ngrx','tailwind','ionic','database','mongo','sql'],
+    {q:'Key skills?', k:['skill','stack','technolog','frontend','front end','typescript','rxjs','ngrx','tailwind','ionic','database','mongo','sql'],
      a:'Angular, TypeScript, RxJS, NgRx, SCSS and Tailwind CSS on the front end; ASP.NET Core (C#), Node.js and NestJS on the back end; Azure DevOps and Docker; MongoDB, MySQL, Oracle and Firebase; plus OpenAI GPT APIs.'},
     {q:'Side projects?', k:['project','portfolio','side','built','postman2ui','cmdbin','command bin','clipmods','shoutit','own'],
      a:'Live tools he built: <a href="https://postman2ui.thevv.me" target="_blank" rel="noopener">Postman2UI</a>, <a href="https://cmdbin.thevv.me" target="_blank" rel="noopener">Command Bin</a> and <a href="https://clipmods.thevv.me" target="_blank" rel="noopener">ClipMods</a>. He also builds and maintains <a href="https://shoutit.live" target="_blank" rel="noopener">shoutit.live</a>.'},
@@ -178,7 +178,7 @@
     for (const item of QA) {
       let s = 0;
       for (const k of item.k) {
-        if (k.length <= 3 ? new RegExp('[^a-z#.]' + k.replace(/[.#+]/g, '\\$&') + '[^a-z]').test(t) : t.includes(k)) s += k.length;
+        if (k.length <= 3 ? new RegExp('[^a-z#.]' + k.replace(/[.#+]/g, '\\$&') + '[^a-z]').test(t) : t.includes(k)) s += Math.max(k.length, 6);
       }
       if (s > score) { score = s; best = item; }
     }
