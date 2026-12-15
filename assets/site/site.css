@@ -320,3 +320,10 @@ form .btn{background:#b8f5d0;color:#0b0c0e;border-color:#b8f5d0}
 .contact :focus-visible{outline-color:#b8f5d0}
 .stats div:hover{background:rgba(184,245,208,.08)}
 .portrait img{position:relative}
+
+/* v4: big stat numbers, still photo */
+.stats b{display:flex;align-items:baseline;gap:2px;color:var(--ink)}
+.stats b span{display:inline;font:inherit;color:inherit;margin:0;font-variant-numeric:tabular-nums}
+.stats b{font-size:clamp(40px,4.6vw,56px)}
+.stats > div > span{font-size:14px}
+.portrait img{animation:none!important;transform:none!important}
