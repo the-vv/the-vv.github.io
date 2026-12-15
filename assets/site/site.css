@@ -282,3 +282,41 @@ section{background:transparent}
   .job li{opacity:1;transform:none;transition:none}
   .glow,.proj.tilt{transition:none;transform:none}
 }
+
+/* ===== v3: dark-first look, compact portrait card ===== */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root{--bg:#0a0c0d;--bg2:#121618;--ink:#f1f4f2;--soft:#a3acb0;--line:#222a2d;--mint-ink:#b8f5d0;--glow:rgba(184,245,208,.10)}
+.blob{opacity:.16;filter:blur(110px)}
+.b1{background:#10b981;width:38vmax;height:38vmax}
+.b2{background:#0e7490;width:34vmax;height:34vmax}
+.b3{background:#134e4a;width:24vmax;height:24vmax;opacity:.3}
+.gridbg{opacity:.35}
+.hero h1{background:linear-gradient(100deg,#f1f4f2 30%,#b8f5d0 50%,#f1f4f2 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text}
+
+.hero .wrap{min-height:min(calc(100svh - 68px),860px)}
+.portrait{align-self:center;justify-self:end;width:100%;max-width:440px;aspect-ratio:4/5;min-height:0;max-height:560px;border-radius:28px;background:transparent;box-shadow:0 40px 90px -40px rgba(16,185,129,.45);place-items:end center}
+.portrait::before{inset:-60%;background:conic-gradient(from 0deg,transparent 0 60%,rgba(184,245,208,.9) 75%,transparent 90%);animation:spin 6s linear infinite}
+.portrait::after{inset:1.5px;border-radius:26.5px;background:radial-gradient(circle at 55% 38%,rgba(184,245,208,.28),transparent 55%),radial-gradient(circle at 20% 100%,rgba(14,116,144,.35),transparent 50%),linear-gradient(165deg,#141c1a,#0b0f0e 70%)}
+.portrait img{width:auto;max-width:100%;height:94%;object-fit:contain;object-position:bottom;margin:0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+.portrait figcaption{left:14px;right:14px;bottom:14px}
+.portrait figcaption span{background:rgba(10,12,13,.72);color:#b8f5d0;border:1px solid rgba(184,245,208,.25);backdrop-filter:blur(8px)}
+.portrait .ring{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background-image:linear-gradient(rgba(184,245,208,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(184,245,208,.06) 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 70%)}
+@media(max-width:900px){.portrait{justify-self:center;max-width:360px;max-height:450px}}
+
+.skill.big.glow{background:linear-gradient(135deg,rgba(184,245,208,.16),rgba(14,116,144,.14));color:var(--ink);border-color:rgba(184,245,208,.3)}
+.skill.big .chips span{background:rgba(10,12,13,.5);border-color:rgba(184,245,208,.25);color:var(--ink)}
+.skill.big .ico{background:rgba(184,245,208,.18);color:#b8f5d0}
+.rec .award.glow{background:linear-gradient(160deg,rgba(184,245,208,.14),rgba(10,12,13,.6));color:var(--ink);border-color:rgba(184,245,208,.3)}
+.rec .award li span{color:var(--soft)}
+.rec .award li:first-child b{color:#b8f5d0}
+.proj .art{height:130px}
+.contact{background:linear-gradient(160deg,#0f1f1a,#0a0c0d 70%);color:var(--ink);border-top:1px solid var(--line)}
+.contact .lead{color:var(--soft)}
+.contact .kicker{color:#b8f5d0 !important}
+.reach svg{background:rgba(184,245,208,.14);color:#b8f5d0}
+input,textarea{background:rgba(255,255,255,.04);color:var(--ink);border-color:var(--line)}
+input:focus,textarea:focus{border-color:#b8f5d0}
+form .btn{background:#b8f5d0;color:#0b0c0e;border-color:#b8f5d0}
+.contact :focus-visible{outline-color:#b8f5d0}
+.stats div:hover{background:rgba(184,245,208,.08)}
+.portrait img{position:relative}
