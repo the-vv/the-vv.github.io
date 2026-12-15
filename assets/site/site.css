@@ -329,3 +329,7 @@ form .btn{background:#b8f5d0;color:#0b0c0e;border-color:#b8f5d0}
 .portrait img{animation:none!important;transform:none!important}
 .portrait figcaption span{animation:fadein .6s ease both;animation-delay:calc(700ms + var(--i,0) * 100ms)}
 @keyframes fadein{from{opacity:0}}
+/* v5: timeline dot centered on the line (line center is 10px from .xp; job padding box starts 35px in) */
+.xp.tl::before,.xp.tl::after,.xp.tl .job::after{box-sizing:border-box}
+.xp.tl .job::after{width:20px;height:20px;left:-35px;top:32px}
+@media(max-width:760px){.xp.tl .job::after{left:-30px}}
